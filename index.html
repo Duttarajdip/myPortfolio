@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="nav-container">
+      <div class="logo"><span>Rajdip</span> Dutta</div>
+         <nav>
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="./ASSETS/RAJDIP DUTTA CV FULL RIGHT-NEW.pdf" id="resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="intro">Hello!</p>
+      <h1>I’m <span>Rajdip</span><span>Dutta</span>, IT Support Engineer</h1>
+      <p class="desc">IT Support professional with experience in computer hardware, basic networking, and troubleshooting.</p>
+      <div class="hero-buttons">
+        <a href="#" class="portfolio">Portfolio</a>
+        <a href="#" class="hire">Hire me</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="./ASSETS/pic.jpg" alt="Rajdip">
+    </div>
+  </section>
+  <!-- ===== Work Experience Section ===== -->
+<section class="work" id="work">
+  <div class="container">
+    <h2>Work Experience</h2>
+    <div class="work-list">
+
+         <div class="work-item">
+        <h3>Backup Engineer (RBI Project)</h3>
+        <span class="time">2025</span>
+        <p>Handled backup systems for <strong>Reserve Bank of India</strong> project. Focused on data recovery, system reliability, and secure IT infrastructure support.</p>
+      </div>
+
+      <div class="work-item">
+        <h3>IT Support Engineer</h3>
+        <span class="time">2022 – 2024</span>
+        <p>Worked at <strong>C.E. Testing Pvt. Ltd (under Micro Lab)</strong>. Responsible for maintaining all lab & in-house PCs, troubleshooting hardware issues, and ensuring smooth IT operations.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Education Section ===== -->
+<section class="education" id="education">
+  <div class="container">
+    <h2>Education</h2>
+    <div class="edu-list">
+
+      <div class="edu-item">
+        <h3>Frontend Development Training</h3>
+        <span class="time">2025</span>
+        <p>Completed professional training in <strong>HTML, CSS, Js, bootstrap, Flexbox, and Responsive Web Design</strong> at Webskkiter Academy.</p>
+      </div>
+
+     <div class="edu-item">
+        <h3>Bachelor’s Degree (Previous Course)</h3>
+        <span class="time">20</span>
+        <p>Currently pursuing <strong>BCA</strong>, focusing on <strong>computer applications, software development, programming languages, and IT systems</strong> to build a strong foundation in modern computing.</p>
+      </div>
+
+       <div class="edu-item">
+        <h3>George Telegraph Training Institute</h3>
+        <span class="time">2019 – 2020</span>
+        <p>Completed hardware and networking training at <strong>George Telegraph</strong>, covering computer assembly, troubleshooting, and LAN/WAN basics.</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Higher Secondary (12th)</h3>
+        <span class="time">2018</span>
+        <p>Completed Higher Secondary Education in Science stream.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-container">
+    <!-- Profile Image -->
+    <div class="about-img">
+      <img src="./ASSETS/about.webp" alt="Rajdip Dutta">
+    </div>
+
+    <!-- About Content -->
+    <div class="about-content">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm <strong>Rajdip Dutta</strong>. I’m passionate about 
+        <b>IT Support and Frontend Development</b>.  
+        With hands-on experience in computer hardware, networking fundamentals,  
+        and strong knowledge of <b>HTML, CSS, and responsive design</b>,  
+        I love building user-friendly and modern websites.  
+        Currently, I’m pursuing <b>BCA in Computer Applications</b>  
+        and continuously improving my technical skills.
+      </p>
+      <a href="./ASSETS/RAJDIP DUTTA CV FULL RIGHT-NEW.pdf" class="btn">Download CV</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="contact-container">
+    <!-- Heading -->
+    <h2>Contact Me</h2>
+    <p>Let’s connect! You can reach me through this form or my contact details below.</p>
+
+    <div class="contact-content">
+      <!-- Left side: Contact Info -->
+      <div class="contact-info">
+        <p><strong>Email:</strong> drajdip625@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9876543210</p>
+        <p><strong>Location:</strong> Kolkata, India</p>
+      </div>
+
+      <!-- Right side: Contact Form -->
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+
+  <script>
+    function toggleMenu() {
+      document.querySelector("nav ul").classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>
